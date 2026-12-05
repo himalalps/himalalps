@@ -18,23 +18,23 @@ I'm now a master student at Gaoling School of Artificial Intelligence, Renmin Un
 
 ```text
 💬 Programming Languages: 
-Markdown                 11 hrs 25 mins      ██████░░░░░░░░░░░░░░░░░░░   25.77 % 
-Python                   10 hrs 26 mins      ██████░░░░░░░░░░░░░░░░░░░   23.56 % 
-Other                    9 hrs 1 min         █████░░░░░░░░░░░░░░░░░░░░   20.34 % 
-Bash                     3 hrs 52 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.73 % 
-JSON                     2 hrs 27 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
+Markdown                 12 hrs 38 mins      ███████░░░░░░░░░░░░░░░░░░   28.62 % 
+Python                   10 hrs 53 mins      ██████░░░░░░░░░░░░░░░░░░░   24.67 % 
+Other                    10 hrs 28 mins      ██████░░░░░░░░░░░░░░░░░░░   23.73 % 
+Bash                     2 hrs 32 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.74 % 
+JSON                     2 hrs 11 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   04.98 % 
 
 🔥 Editors: 
-VS Code                  25 hrs 49 mins      ███████████████░░░░░░░░░░   58.26 % 
-Antigravity CLI          9 hrs 46 mins       ██████░░░░░░░░░░░░░░░░░░░   22.05 % 
-OMP                      8 hrs 43 mins       █████░░░░░░░░░░░░░░░░░░░░   19.69 % 
+VS Code                  26 hrs 20 mins      ███████████████░░░░░░░░░░   59.62 % 
+OMP                      10 hrs 28 mins      ██████░░░░░░░░░░░░░░░░░░░   23.71 % 
+Antigravity CLI          7 hrs 21 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
 
 💻 Operating System: 
-Linux                    44 hrs 20 mins      █████████████████████████   100.00 % 
+Linux                    44 hrs 10 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 2026-12-04 Fri UTC
+ Last Updated on 2026-12-05 Sat UTC
 <!--END_SECTION:waka-->
 
 ## Languages and Tools
