@@ -18,26 +18,26 @@ I'm now a master student at Gaoling School of Artificial Intelligence, Renmin Un
 
 ```text
 💬 Programming Languages: 
-Python                   15 hrs 11 mins      ████████░░░░░░░░░░░░░░░░░   31.50 % 
-Markdown                 13 hrs 12 mins      ███████░░░░░░░░░░░░░░░░░░   27.36 % 
-Other                    7 hrs 25 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.39 % 
-Bash                     5 hrs 17 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.97 % 
-YAML                     1 hr 53 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.90 % 
+Python                   13 hrs 42 mins      ████████░░░░░░░░░░░░░░░░░   31.35 % 
+Markdown                 11 hrs 54 mins      ███████░░░░░░░░░░░░░░░░░░   27.23 % 
+Other                    7 hrs 27 mins       ████░░░░░░░░░░░░░░░░░░░░░   17.06 % 
+Bash                     3 hrs 33 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.16 % 
+YAML                     1 hr 51 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.24 % 
 
 🔥 Editors: 
-VS Code                  31 hrs 19 mins      ████████████████░░░░░░░░░   64.94 % 
-OMP                      16 hrs 54 mins      █████████░░░░░░░░░░░░░░░░   35.04 % 
-Antigravity CLI          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
+VS Code                  28 hrs 20 mins      ████████████████░░░░░░░░░   64.84 % 
+OMP                      15 hrs 21 mins      █████████░░░░░░░░░░░░░░░░   35.13 % 
+Antigravity CLI          0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 
 💻 Operating System: 
-Linux                    46 hrs 59 mins      ████████████████████████░   97.38 % 
-WSL                      50 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.75 % 
-Mac                      23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.80 % 
-Windows                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Linux                    42 hrs 27 mins      ████████████████████████░   97.11 % 
+WSL                      50 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.93 % 
+Mac                      23 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.88 % 
+Windows                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
 ```
 
 
- Last Updated on 2026-12-16 Wed UTC
+ Last Updated on 2026-12-17 Thu UTC
 <!--END_SECTION:waka-->
 
 ## Languages and Tools
