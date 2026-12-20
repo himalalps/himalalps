@@ -10,32 +10,32 @@ I'm now a master student at Gaoling School of Artificial Intelligence, Renmin Un
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C436%20hrs%203%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C442%20hrs%206%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-700%20hrs%2030%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-707%20hrs%2054%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Python                   18 hrs 28 mins      ██████████░░░░░░░░░░░░░░░   38.13 % 
-Markdown                 10 hrs 44 mins      ██████░░░░░░░░░░░░░░░░░░░   22.16 % 
-Other                    6 hrs 44 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.91 % 
-Bash                     4 hrs 57 mins       ███░░░░░░░░░░░░░░░░░░░░░░   10.23 % 
-XML                      1 hr 34 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.25 % 
+Python                   18 hrs 37 mins      ██████████░░░░░░░░░░░░░░░   39.17 % 
+Markdown                 10 hrs 27 mins      ██████░░░░░░░░░░░░░░░░░░░   22.01 % 
+Other                    7 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
+Bash                     5 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
+XML                      1 hr 38 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
 
 🔥 Editors: 
-VS Code                  31 hrs 48 mins      ████████████████░░░░░░░░░   65.68 % 
-OMP                      16 hrs 37 mins      █████████░░░░░░░░░░░░░░░░   34.32 % 
+VS Code                  32 hrs 13 mins      █████████████████░░░░░░░░   67.77 % 
+OMP                      15 hrs 19 mins      ████████░░░░░░░░░░░░░░░░░   32.23 % 
 
 💻 Operating System: 
-Linux                    47 hrs 38 mins      █████████████████████████   98.35 % 
-WSL                      45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.58 % 
+Linux                    46 hrs 45 mins      █████████████████████████   98.32 % 
+WSL                      45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
 Windows                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
 ```
 
 
- Last Updated on 2026-12-19 Sat UTC
+ Last Updated on 2026-12-20 Sun UTC
 <!--END_SECTION:waka-->
 
 ## Languages and Tools
