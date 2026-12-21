@@ -10,32 +10,30 @@ I'm now a master student at Gaoling School of Artificial Intelligence, Renmin Un
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C442%20hrs%206%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C444%20hrs%2026%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-707%20hrs%2054%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-711%20hrs%208%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Python                   18 hrs 37 mins      ██████████░░░░░░░░░░░░░░░   39.17 % 
-Markdown                 10 hrs 27 mins      ██████░░░░░░░░░░░░░░░░░░░   22.01 % 
-Other                    7 hrs 18 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.36 % 
-Bash                     5 hrs 39 mins       ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
-XML                      1 hr 38 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.45 % 
+Python                   17 hrs 12 mins      ██████████░░░░░░░░░░░░░░░   38.49 % 
+Markdown                 9 hrs 37 mins       █████░░░░░░░░░░░░░░░░░░░░   21.55 % 
+Other                    7 hrs 3 mins        ████░░░░░░░░░░░░░░░░░░░░░   15.80 % 
+Bash                     5 hrs 40 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.69 % 
+XML                      1 hr 31 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   03.40 % 
 
 🔥 Editors: 
-VS Code                  32 hrs 13 mins      █████████████████░░░░░░░░   67.77 % 
-OMP                      15 hrs 19 mins      ████████░░░░░░░░░░░░░░░░░   32.23 % 
+VS Code                  30 hrs 26 mins      █████████████████░░░░░░░░   68.08 % 
+OMP                      14 hrs 16 mins      ████████░░░░░░░░░░░░░░░░░   31.92 % 
 
 💻 Operating System: 
-Linux                    46 hrs 45 mins      █████████████████████████   98.32 % 
-WSL                      45 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.61 % 
-Windows                  2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 % 
+Linux                    44 hrs 42 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 2026-12-20 Sun UTC
+ Last Updated on 2026-12-21 Mon UTC
 <!--END_SECTION:waka-->
 
 ## Languages and Tools
