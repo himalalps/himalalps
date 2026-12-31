@@ -10,30 +10,30 @@ I'm now a master student at Gaoling School of Artificial Intelligence, Renmin Un
 </p>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C503%20hrs%2035%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C509%20hrs%2057%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-777%20hrs%2055%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-785%20hrs%202%20mins-blue?style=flat)
 
 📊 **This Week I Spent My Time On** 
 
 ```text
 💬 Programming Languages: 
-Python                   18 hrs 33 mins      █████████░░░░░░░░░░░░░░░░   35.57 % 
-Markdown                 13 hrs 1 min        ██████░░░░░░░░░░░░░░░░░░░   24.95 % 
-Other                    7 hrs 50 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.02 % 
-Bash                     6 hrs 24 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.27 % 
-XML                      3 hrs 11 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   06.13 % 
+Python                   15 hrs 11 mins      ███████░░░░░░░░░░░░░░░░░░   29.85 % 
+Markdown                 13 hrs 47 mins      ███████░░░░░░░░░░░░░░░░░░   27.09 % 
+Bash                     7 hrs 37 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.97 % 
+Other                    6 hrs 52 mins       ███░░░░░░░░░░░░░░░░░░░░░░   13.50 % 
+XML                      3 hrs 39 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.19 % 
 
 🔥 Editors: 
-OMP                      28 hrs 51 mins      ██████████████░░░░░░░░░░░   55.29 % 
-VS Code                  23 hrs 19 mins      ███████████░░░░░░░░░░░░░░   44.71 % 
+OMP                      31 hrs 30 mins      ███████████████░░░░░░░░░░   61.88 % 
+VS Code                  19 hrs 24 mins      ██████████░░░░░░░░░░░░░░░   38.12 % 
 
 💻 Operating System: 
-Linux                    52 hrs 10 mins      █████████████████████████   100.00 % 
+Linux                    50 hrs 54 mins      █████████████████████████   100.00 % 
 ```
 
 
- Last Updated on 2026-12-30 Wed UTC
+ Last Updated on 2026-12-31 Thu UTC
 <!--END_SECTION:waka-->
 
 ## Languages and Tools
